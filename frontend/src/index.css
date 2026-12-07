@@ -1,0 +1,24 @@
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/600.css";
+@import "@fontsource/dm-sans/700.css";
+@import "@fontsource/manrope/600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+  --color-ink: #17211d;
+  --color-muted: #69746f;
+  --color-canvas: #f5f7f5;
+  --color-line: #e4e9e6;
+  --color-brand: #176b4d;
+  --color-brand-soft: #e7f3ed;
+  --shadow-card: 0 12px 36px rgb(24 42 34 / 10%);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+}
